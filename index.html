@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Railway Reservation System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="login-section" class="centered">
+      <h1>Railway Reservation System</h1>
+      <form id="login-form" autocomplete="off">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter username"
+          required
+        />
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter password"
+          required
+        />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+    <div id="dashboard-section" class="hidden">
+      <header>
+        <h2>Welcome, <span id="user-display"></span>!</h2>
+        <button id="logout-btn">Logout</button>
+      </header>
+      <main>
+        <div id="success-message"></div>
+        <h3>Book a New Ticket</h3>
+        <form id="book-ticket-form">
+          <label for="source">Source</label>
+          <input type="text" id="source" placeholder="Enter source" required />
+          <label for="destination">Destination</label>
+          <input
+            type="text"
+            id="destination"
+            placeholder="Enter destination"
+            required
+          />
+          <label for="date">Date</label>
+          <input type="date" id="date" required />
+          <button type="submit">Book Ticket</button>
+        </form>
+        <hr class="section-divider" />
+        <h3>Your Tickets</h3>
+        <div id="tickets-list"></div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
